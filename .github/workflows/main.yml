@@ -1,0 +1,6 @@
+- name: APK action
+  uses: WaterLemons2k/apk-action@v1.1.2
+  with:
+    java-version: '17'
+    gradle-args: '--no-daemon'
+    release: false
